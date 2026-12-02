@@ -26,6 +26,7 @@ export type Database = {
           user_answer: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           ai_feedback?: string | null
           created_at?: string
@@ -87,6 +88,7 @@ export type Database = {
           unit_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed_at?: string | null
           created_at?: string
@@ -171,6 +173,7 @@ export type Database = {
           user_id: string
           warning_shown: boolean
         }
+        ComputedFields: never
         Insert: {
           attempt_type: string
           created_at?: string
@@ -201,6 +204,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -238,6 +242,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           cognitive_level?: string | null
           complexity_level?: string | null
@@ -300,6 +305,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           error?: string | null
@@ -340,6 +346,7 @@ export type Database = {
           unit_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           char_count?: number
           content: string
@@ -403,6 +410,7 @@ export type Database = {
           unit_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -438,6 +446,7 @@ export type Database = {
           subject_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -473,6 +482,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -503,6 +513,7 @@ export type Database = {
           times_wrong: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
